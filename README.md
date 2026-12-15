@@ -28,7 +28,7 @@
 | 方式 | 怎么做 |
 |:--- |:--- |
 | 本地打开 | 下载 `index.html`，双击用浏览器打开，离线可用（卡片上的热门来源链接除外） |
-| 在线访问 | 开启 GitHub Pages 后访问：仓库 Settings → Pages → Branch 选 `main` → Save |
+| 在线访问 | [marchtri.github.io/ui-animation-library](https://marchtri.github.io/ui-animation-library/)，打开就能用 |
 
 ## 内容一览
 
