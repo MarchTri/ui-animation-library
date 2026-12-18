@@ -63,17 +63,17 @@
     <circle cx="88" cy="83" r="5" fill="#ff4d6d"/>
     <text x="104" y="89" font-size="15" fill="#ffb3c1">活预览 · 真能操作</text>
     <text x="62" y="168" font-size="58" font-weight="800" fill="url(#title)">前端 UI 动画预览库</text>
-    <text x="64" y="212" font-size="21" fill="#aebadd">841 条动画、组件、风格与特效，点开就能看</text>
+    <text x="64" y="212" font-size="21" fill="#aebadd">847 条动画、组件、风格与特效，点开就能看</text>
     <text x="64" y="244" font-size="21" fill="#aebadd">一键复制功能架构，发给 AI 照着做</text>
     <g font-size="15.5" font-weight="700">
       <rect x="64" y="282" width="118" height="42" rx="21" fill="#ffffff" fill-opacity="0.1" stroke="#ffffff" stroke-opacity="0.3"/>
-      <text x="84" y="309" fill="#ffffff">动画 353</text>
+      <text x="84" y="309" fill="#ffffff">动画 354</text>
       <rect x="194" y="282" width="104" height="42" rx="21" fill="#ffffff" fill-opacity="0.1" stroke="#ffffff" stroke-opacity="0.3"/>
-      <text x="216" y="309" fill="#ffffff">UI 251</text>
+      <text x="216" y="309" fill="#ffffff">UI 255</text>
       <rect x="310" y="282" width="104" height="42" rx="21" fill="#ffffff" fill-opacity="0.1" stroke="#ffffff" stroke-opacity="0.3"/>
       <text x="330" y="309" fill="#ffffff">风格 65</text>
       <rect x="426" y="282" width="104" height="42" rx="21" fill="#ffffff" fill-opacity="0.1" stroke="#ffffff" stroke-opacity="0.3"/>
-      <text x="446" y="309" fill="#ffffff">特效 91</text>
+      <text x="446" y="309" fill="#ffffff">特效 92</text>
     </g>
     <text x="64" y="368" font-size="15" fill="#7f8db3">单文件零依赖 · 离线可用 · 每两天更新 · 热门有据可查</text>
   </g>
