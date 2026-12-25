@@ -2,6 +2,13 @@
 
 每次增删都记在这里：加了什么、淘汰或降级了什么、依据什么。库内也有同样的更新记录页，可按标签筛选、点条目名跳到卡片。
 
+## 2026-12-25 顶级整改
+
+- 热门硬标准收紧：最近热门只给最近 30 天内、精确发布日期、来源链接与核查日期齐全的条目；社区精选日期与作品发布日期分开标注
+- 审计发现 98 条热门中 44 条无精确发布日期、26 条超 30 天，70 条降级为常用经典，热门砍到 37 条（动画 7、UI 20、风格 2、特效 8）
+- 来源池扩到一线官方与 Dribbble、Behance、CodePen 精选、Figma Community、Mobbin、Godly、Product Hunt、Rive、站酷等社区
+- 新增 11 条真能操作条目（TentUI 悬挂式看板、React Bits 霓虹灯管字、Codrops 粒子池、Chrome 滚动触发/焦点组、Base UI 列表框、Material 滚动单位字段、three.js LOD 交叉淡化等），共 874 条
+
 ## 2026-12-23 两天一更新
 
 - 新增 4 条 UI，全部新类型、标「本库新增」、带工作属性与功能架构七段复制、真能操作、示例数据明示：「语音生图坞 Imagine Dock」（最近热门，Aceternity UI 2026-12-22 发布，新增「AI 生图坞」类型）、「箱线分布图 Box Plot Chart」（新增「分布箱线」类型）、「旭日层级图 Sunburst Chart」（新增「层级旭日」类型）、「节点连线画布 Signal Wires」（新增「节点连线」类型）。来源：https://ui.aceternity.com/changelog 、https://smoothui.dev/docs/guides/changelog （图表组 2026-12-19 发布）、https://smoothui.dev/docs/components/signal-wires ，均于 2026-12-23 核查，只借鉴名称思路自行实现
