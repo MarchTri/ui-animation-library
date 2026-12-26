@@ -9,7 +9,7 @@
 [![Repo size](https://img.shields.io/github/repo-size/MarchTri/ui-animation-library?style=for-the-badge&color=8b5cf6)](https://github.com/MarchTri/ui-animation-library)
 ![Single file](https://img.shields.io/badge/%E5%8D%95%E6%96%87%E4%BB%B6-%E9%9B%B6%E4%BE%9D%E8%B5%96-22c55e?style=for-the-badge)
 
-**874 条活预览 · 点开就能看 · 一键复制功能架构发给 AI 照着做**
+**662 条活预览 · 点开就能看 · 一键复制功能架构发给 AI 照着做**
 
 [快速开始](#快速开始) · [内容一览](#内容一览) · [核心功能](#核心功能) · [场景组合](#场景组合) · [热门标准](#最近热门的标准) · [更新记录](CHANGELOG.md)
 
@@ -36,10 +36,10 @@
 
 | 标签 | 数量 | 类型 | 最近热门 | 说明 |
 |:--- |:---: |:---: |:---: |:--- |
-| **动画** | 359 | 38 类 | 7 | 入场、滚动驱动、文字、卡片、背景、加载、交互反馈 |
-| **UI** | 272 | 35 类 | 20 | 按钮、表单、导航、数据展示、AI 界面组件，真能操作 |
-| **风格** | 65 | 9 类 | 2 | 液态玻璃、数据 Bento、提示词优先、新粗野、极简 |
-| **特效设计** | 97 + 17 | 28 类 | 8 | 粒子、流体、光影、3D，加动画设计工具与知识卡 |
+| **动画** | 239 | 39 类 | 7 | 入场、滚动驱动、文字、卡片、背景、加载、交互反馈 |
+| **UI** | 221 | 37 类 | 26 | 按钮、表单、导航、数据展示、AI 界面组件，真能操作 |
+| **风格** | 53 | 9 类 | 1 | 液态玻璃、数据 Bento、提示词优先、新粗野、极简 |
+| **特效设计** | 68 + 17 | 30 类 | 10 | 粒子、流体、光影、3D，加动画设计工具与知识卡 |
 | **前端** | 32 | — | — | 布局、请求封装、防抖节流、深色模式 |
 | **后端** | 32 | — | — | REST 接口、鉴权、缓存、部署 |
 
@@ -136,13 +136,13 @@ backdrop-filter 加边缘描边；手机端降低模糊面积保性能
 
 ## 「最近热门」的标准
 
-热门不乱标。标了「最近热门」的条目必须有可核查依据，卡面显示来源、链接、发布日期与核查日期；每标签占比约一成，30 到 60 天过期自动降级为「常用经典」。「本库新增」与业界新出分开标注。
+热门不乱标。标了「最近热门」的条目必须发布或重大更新在最近 30 天内、来自顶级来源，卡面显示来源、官方链接、精确发布日期与核查日期；每标签占比不超过约一成，超过 30 天一律降级为「常用经典」，不设宽限。「本库新增」与业界新出分开标注，社区精选日期与作品发布日期分开标注。
 
 > 这个库曾经热门通胀到 65%，首屏全是 CSS 规范特性。整改后立下硬标准，详见 [docs/hot-standard.md](docs/hot-standard.md)。
 
 ## 更新节奏
 
-每两天更新一次：核查 Aceternity、Magic UI、React Bits、Cult UI、SmoothUI、Origin UI、shadcn/ui 等源站的最新组件与类别，**优先补新类型**，其次补经核实的热门新款；同时淘汰重复变体与老套内容，过期热门降级。每次增删都记进 [CHANGELOG.md](CHANGELOG.md) 与库内的更新记录页。
+每两天更新一次：核查一线产品与官方（Apple、Google Material、Linear、Vercel、Raycast、Arc、Figma、Framer）、获奖与精选站（Awwwards、Codrops、Godly/Recent、Land-book、SiteInspire、Mobbin、Product Hunt）、社区（Dribbble、Behance、CodePen 精选、Figma Community、Framer 社区、Webflow Showcase、Rive、LottieFiles、Spline、Shadertoy、three.js 官方示例、站酷、UI中国、即时设计）与官方动效/组件库（GSAP、Motion、Aceternity、Magic UI、React Bits、Cult UI、SmoothUI、Origin UI、shadcn/ui）的最新发布，**优先补新类型**；新增逐条过设计工作流审核门，演示保真对不上源站的直接淘汰；同时淘汰重复变体与老套内容，过期热门降级。每次增删都记进 [CHANGELOG.md](CHANGELOG.md) 与库内的更新记录页。
 
 ## 仓库结构
 
