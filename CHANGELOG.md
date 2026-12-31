@@ -2,6 +2,13 @@
 
 每次增删都记在这里：加了什么、淘汰或降级了什么、依据什么。库内也有同样的更新记录页，可按标签筛选、点条目名跳到卡片。
 
+## 2026-12-29 两天一更新
+
+- 新增 6 条 6 个新类型，全部标「本库新增」、带工作属性与功能架构七段复制、真能操作、示例数据明示：UI「对话内设计控件 Design Controls in Chat」（最近热门，Framer 官方 2026-11-30 发布，新增对话内设计控件类型）、「智能体运行台 Agent Workbench」（最近热门，Linear 官方 2026-12-17 发布 Workbench beta，新增智能体运行台类型）、「终端试玩联动 Terminal Tryout」（最近热门，Aceternity UI 2026-12-28 发布，新增终端试玩类型）、「推理力度滑杆 Effort Picker」（只标本库新增，TentUI 官方 changelog 为 2026 年 12 月汇总、无单条精确日期，新增推理力度类型）；动画「拉绳百叶揭幕 Location Blinds」（最近热门，Codrops 2026-12-27 发布，新增拉绳百叶类型，自研 CSS 近似明示）；特效「血幕流体转场 Blood Transition」（最近热门，SmoothUI 2026-12-28 发布，新增流体覆盖转场类型，canvas 近似明示）。来源：https://www.framer.com/updates/agents-design-controls 、https://linear.app/changelog 、https://ui.aceternity.com/changelog 、https://tentui.com/changelog 、https://tympanus.net/codrops/hub/all/ 、https://smoothui.dev/docs/guides/changelog ，均于 2026-12-29 核查，只借鉴名称思路自行实现
+- 设计工作流审核门逐条过审：去 AI 味、黑白红品牌规范、演示保真、玻璃对比、无障碍响应式、现代 Web；6 条全部通过。审核淘汰：Codrops Peel-Off Effects 2026-12-28（与可撕贴纸重复）、Neural Clouds 2026-12-28（重型 WebGL，手机性能与保真不过）、Awwwards VONDER 2026-12-28 与 Adam Perlis 2026-12-27 每日最佳（具体交互未核实）、SmoothUI Blood 其余 6 件（工作场景弱，只取转场）、Aceternity Prism Sweep 2026-12-27（棱镜分光重复）、React Bits Glass Surface 2026-12-25 与 Neon Text 2026-12-24（玻璃重复/已入库）、Figma 玻璃效果（重复）、Magic UI/Cult UI/Origin UI（无带日期新组件）、Dribbble 与站酷（无带日期单作证据）、Product Hunt 设计工具（整站产品非组件）、TentUI 其余 12 月条目（停扩量暂缓）
+- 热门逐条复核（30 天硬标准，界线 2026-11-29）：无超窗；执行每标签热门占比约 10% 上限，只摘热门标降为常用经典 3 条，条目不删：UI「语音信号光球」（2026-12-13）、「改写差异审阅」（2026-12-13）；特效「边缘扩张」（2026-12-08）。收藏/项目/对比/最近看过未动，前端/后端未动
+- 更新后共 674 条：动画 241（42 类，热门 8，3.3%）、UI 230（51 类，热门 23，10.0%）、风格 53（9 类，热门 1，1.9%）、特效 69（33 类，热门 7，10.1%）、动画设计 17、前端 32、后端 32
+
 ## 2026-12-27 两天一更新
 
 - 新增 6 条 6 个新类型，全部只标「本库新增」、不标最近热门，带工作属性与功能架构七段复制、真能操作、示例数据明示：UI「滑动确认 Slide to Confirm」（新增滑动确认类型）、「变速擦洗 Precision Scrub」（新增变速擦洗类型）、「自然语言日期 Natural Date Field」（新增自然语言日期类型）、「抖动编辑 Jiggle Mode」（新增抖动编辑类型）、「磁吸投放 Magnetic Dropzone」（新增磁吸投放类型）；动画「粉尘消散 Dust Delete」（新增粉尘消散类型，粒子按行配色近似明示）。来源 TentUI 官方 changelog https://tentui.com/changelog 于 2026-12-27 核查，为 2026 年 12 月发布汇总、无单条精确发布日期，故不标热门、不编日期，来源等级为 shadcn/ui 生态组件库，只借鉴名称思路自行实现
