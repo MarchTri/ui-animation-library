@@ -2,6 +2,12 @@
 
 每次增删都记在这里：加了什么、淘汰或降级了什么、依据什么。库内也有同样的更新记录页，可按标签筛选、点条目名跳到卡片。
 
+## 2026-12-31 对标补强与真材实料整改
+
+- 对标 UI Atlas 补三项：自组编辑器（6 模板、拖拽吸附、图层、撤销重做、桌面/手机画布、导出整套提示词与 SVG 快照）、提示词参数升级（时长/缓动/API/降级）、演示保真审计
+- 通用操作层整体拆除；逐卡审计真重做 115 条演示（UI 69、动画 45、特效 1），真删重复 1 条
+- 现共 673 条（动画 240、UI 230、风格 53、特效 69、动画设计 17、前端/后端各 32），热门 38 条
+
 ## 2026-12-29 两天一更新
 
 - 新增 6 条 6 个新类型，全部标「本库新增」、带工作属性与功能架构七段复制、真能操作、示例数据明示：UI「对话内设计控件 Design Controls in Chat」（最近热门，Framer 官方 2026-11-30 发布，新增对话内设计控件类型）、「智能体运行台 Agent Workbench」（最近热门，Linear 官方 2026-12-17 发布 Workbench beta，新增智能体运行台类型）、「终端试玩联动 Terminal Tryout」（最近热门，Aceternity UI 2026-12-28 发布，新增终端试玩类型）、「推理力度滑杆 Effort Picker」（只标本库新增，TentUI 官方 changelog 为 2026 年 12 月汇总、无单条精确日期，新增推理力度类型）；动画「拉绳百叶揭幕 Location Blinds」（最近热门，Codrops 2026-12-27 发布，新增拉绳百叶类型，自研 CSS 近似明示）；特效「血幕流体转场 Blood Transition」（最近热门，SmoothUI 2026-12-28 发布，新增流体覆盖转场类型，canvas 近似明示）。来源：https://www.framer.com/updates/agents-design-controls 、https://linear.app/changelog 、https://ui.aceternity.com/changelog 、https://tentui.com/changelog 、https://tympanus.net/codrops/hub/all/ 、https://smoothui.dev/docs/guides/changelog ，均于 2026-12-29 核查，只借鉴名称思路自行实现
