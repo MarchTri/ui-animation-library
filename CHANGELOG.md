@@ -2,6 +2,12 @@
 
 每次增删都记在这里：加了什么、淘汰或降级了什么、依据什么。库内也有同样的更新记录页，可按标签筛选、点条目名跳到卡片。
 
+## 2027-01-02 开源库真套用
+
+- 真集成 Motion 15.1.0（弹层/托盘/通知进出场、按钮按压）、NumberFlow 0.6.2（项目与对比计数）、dnd-kit 0.5.4 新线（项目排序、中文播报、键盘拾放、触摸长按）、bezier-easing 3.2.0（JS 缓动求值）、Magic UI Marquee（MIT，场景页 ticker）；许可证全文见 THIRD-PARTY-LICENSES.md 与 index.html 文件头
+- Animate UI、React Bits 因 MIT + Commons Clause 且与公开镜像同源无法隔离未套；Liquid Glass React 因停更与 Safari/Firefox 折射失效未套
+- 共 677 条、热门 40 条不变；JS gzip 增加约 94.6 kB（约 13.3%）；真实拖拽手感、读屏实际播报、低端安卓帧率未验证
+
 ## 2027-01-02 八个开源 UI 动效项目方法审计改造
 
 - 按 Liquid Glass React、Motion、NumberFlow、dnd-kit、Animate UI、React Bits、Magic UI、bezier-easing 的方法审计全站，只借鉴方法自研，不引入第三方源码与依赖
