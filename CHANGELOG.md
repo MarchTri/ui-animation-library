@@ -2,6 +2,19 @@
 
 每次增删都记在这里：加了什么、淘汰或降级了什么、依据什么。库内也有同样的更新记录页，可按标签筛选、点条目名跳到卡片。
 
+## 2027-01-02 八个开源 UI 动效项目方法审计改造
+
+- 按 Liquid Glass React、Motion、NumberFlow、dnd-kit、Animate UI、React Bits、Magic UI、bezier-easing 的方法审计全站，只借鉴方法自研，不引入第三方源码与依赖
+- 统一动效令牌与四条命名缓动曲线，按钮即时反馈，弹层进出场与焦点归还，Esc 立即关闭；拖拽补键盘/按钮等价路径、Esc 取消与中文播报；真实计数数字滚动；离屏与页面隐藏暂停；玻璃三档降级；reduced-motion 真降级
+- 共 677 条、热门 40 条不变，无新增无真删；真实拖拽手感、真机读屏与低端安卓帧率未验证
+
+## 2026-12-31 两天一更新（夜跑）
+
+- 新增 4 条 4 个新类型，全部标「本库新增+最近热门」、带工作属性与功能架构七段复制、真能操作、示例数据明示：UI「名字种子智能体 Agent Character Picker」（SmoothUI 官方 2026-12-30 发布，新增名字种子角色类型）、「最新优先目录重排 Catalogue Reorder」（SmoothUI 官方 2026-12-31 发布，新增目录重排类型）；动画「逐墙开启房间 Wall-by-Wall Entry」（Codrops 2026-12-30 发布，新增墙面开启转场类型）；特效「法式纹样抖动 Toile Dither」（Codrops Creative Hub 2026-12-28 发布，新增纹样抖动类型，Canvas 近似明示）。来源：https://smoothui.dev/docs/guides/changelog 、https://tympanus.net/codrops/2026/12/30/tonami-komuro-portfolio/ 、https://tympanus.net/codrops/hub/all/ ，均于 2026-12-31 核查，只借鉴名称思路自行实现
+- 设计工作流审核门逐条过审：去 AI 味、黑白红品牌规范、演示保真、玻璃对比、无障碍响应式、现代 Web；4 条全部通过。审核淘汰：Codrops Shadeland 2026-12-29、Nobody 2026-12-28、Three Waterworks 2026-12-30（重型 WebGL 保真与手机性能不过）、botijo 2026-12-30（与名字种子智能体重复）、SmoothUI Pitches/Workshop 2026-12-29（整站模板）与 lighter installs（非 UI）、Aceternity（无 12-28 后新件、Prism Sweep 重复）、React Bits 2026-12-25 玻璃（重复）与 Neon（已入库）、Awwwards Pyzhevsky 2026-12-30 与 Route 66 2026-12-29（具体交互未核实）、Figma/Framer/Linear（无 12-29 至 31 设计发布）、Magic UI/Cult UI/Origin UI（无带日期新组件）、CodePen Spark（最新 2026-12-21 已覆盖）、Dribbble/Behance/站酷（无带日期单作证据）
+- 热门逐条复核（30 天硬标准，界线 2026-12-01）：无新增超窗；占比上限只摘热门标降常用经典 2 条，条目不删：UI「推理强度提示条」、特效「雨幕玻璃背景」。无真删。修特效分区串台与首屏第一张卡完整可见。法式纹样抖动真实拖拽未自动验证，只验方向键与滑杆等价路径
+- 更新后共 677 条：动画 241（热门 9，3.7%）、UI 232（热门 23，9.9%）、风格 53（热门 1，1.9%）、特效 70（热门 7，10.0%）、动画设计 17、前端 32、后端 32，热门共 40 条
+
 ## 2026-12-31 对标补强与真材实料整改
 
 - 对标 UI Atlas 补三项：自组编辑器（6 模板、拖拽吸附、图层、撤销重做、桌面/手机画布、导出整套提示词与 SVG 快照）、提示词参数升级（时长/缓动/API/降级）、演示保真审计
